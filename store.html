@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Shop</title>
+    <link rel="stylesheet" href="store.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&display=swap">
+</head>
+<body>
+    <header>
+        <nav class="nav">
+            <div>
+                <a class="logo" href="index.html" class="logo">Kameo</a>
+            </div>
+            <ul>
+                <li><a href="about.html">About to Kameo</a></li>
+                <li><a href="store.html">Store</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="header-user">
+                <span id="userGreeting" class="hidden"></span>
+                <a href="login.html" id="loginLink" class="login-button">Login</a>
+                <a href="#" id="logoutBtn" class="login-button hidden">Logout</a>
+                <a href="cart.html" class="cart-icon">
+                    <img src="images/cart-icon.png" alt="Cart">
+                </a>
+            </div>
+        </nav>
+    </header> 
+
+    <main>
+        <div class="menu-container">
+            <button class="menu-button">All Products <span class="arrow">⌵</span> 
+            </button>
+            <div class="menu-dropdown">
+                <a href="#dog">Dog Food</a>
+                <a href="#cat">Cat Food</a>
+                <a href="#bird">Bird Food</a>
+                <a href="#fish">Fish Food</a>
+                <a href="#bed">Mattress, Mattress House, Bed</a>
+                <a href="#dog-toys">Dog Toys</a>
+                <a href="#cat-toys">Cat Toys</a>
+                <a href="#tray">Food and Drink Tray</a>
+            </div>
+        </div>
+
+        <section id="dog" class="product-dog-section">
+            <div class="product-dog-card">
+                <img src="images/dog1.png" alt="dog1"/>
+                <h3>Pedigree Adult - For adult dogs</h3>
+                <p class="price">$11.16</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-card">
+                <img src="images/dog2.png" alt="dog2"/>
+                    <h3>Zoi Dog Mixed Flavor - For all dogs</h3>
+                    <p class="price">$11.96</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+            
+            <div class="product-dog-card">
+                <img src="images/dog3.png" alt="dog3"/>
+                    <h3>SmartHeart Adult Roast Beef Flavor - For adult dogs</h3>
+                    <p class="price">$35.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-card">
+                <img src="images/dog4.png" alt="dog4"/>
+                    <h3>Nutritional Sausage for Dogs (1 bar) - For all dogs</h3>
+                    <p class="price">$0.08</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-card">
+                <img src="images/dog5.png" alt="dog5"/>
+                    <h3>Royal Canin Medium Adult - For adult dogs</h3>
+                    <p class="price">$12.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-card">
+                <img src="images/dog6.png" alt="dog6"/>
+                    <h3>Classic Pets Beef Flavour - For adult dogs</h3>
+                    <p class="price">$17.60</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-card">
+                <img src="images/dog7.png" alt="dog7"/>
+                    <h3> Royal Canin Starter Mini (Mother & Babydog)</h3>
+                    <p class="price">$21.50</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-card">
+                <img src="images/dog8.png" alt="dog8"/>
+                    <h3>Dog Smile Beef Flavored Dog Food - For adult dogs</h3>
+                    <p class="price">$11.96</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-card">
+                <img src="images/dog9.png" alt="dog9"/>
+                    <h3>Dog Mania Premium Milk - For adult dogs</h3>
+                    <p class="price">$8.90</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-card">
+                <img src="images/dog10.png" alt="dog10"/>
+                    <h3>Define Adult Dog Food - For adult dogs</h3>
+                    <p class="price">$12.75</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-card">
+                <img src="images/dog11.png" alt="dog11"/>
+                    <h3>Alpo I.Q. Formula Adult Dog Food - For adult dogs</h3>
+                    <p class="price">$13.20</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-card">
+                <img src="images/dog12.png" alt="dog12"/>
+                    <h3>Maxime Adult & Maxime Puppy Dry Dog Food</h3>
+                    <p class="price">$10.50</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-card">
+                <img src="images/dog13.png" alt="dog13"/>
+                    <h3>Classic Dog Food - For adult dogs</h3>
+                    <p class="price">$14.80</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+        </section>
+        
+        <section id="cat" class="product-cat-section">
+            <div class="product-cat-card">
+                <img src="images/cat1.png" alt="cat1"/>
+                    <h3>Whiskas Adult 1+ - For adult cats</h3>
+                    <p class="price">$5.80</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-cat-card">
+                <img src="images/cat2.png" alt="cat2"/>
+                    <h3>Royal Canin Kitten - For baby cats</h3>
+                    <p class="price">$14.40</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-cat-card">
+                <img src="images/cat3.png" alt="cat3"/>
+                    <h3>Nutri Plan Tuna & Krill - For adult cats</h3>
+                    <p class="price">$0.88</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-cat-card">
+                <img src="images/cat4.png" alt="cat4"/>
+                    <h3>Prebiotics Cat Treats (1 bar) - For adult cats</h3>
+                    <p class="price">$2.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-cat-card">
+                <img src="images/cat5.png" alt="cat5"/>
+                    <h3>Catstop - For adult cats</h3>
+                    <p class="price">$11.20</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-cat-card">
+                <img src="images/cat6.png" alt="cat6"/>
+                    <h3>Nutri Plan All Stage - For all cats</h3>
+                    <p class="price">$11.60</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-cat-card">
+                <img src="images/cat7.png" alt="cat7"/>
+                    <h3>Zenith Grain Free Cat Food - For adult cats</h3>
+                    <p class="price">$14.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-cat-card">
+                <img src="images/cat8.png" alt="cat8"/>
+                    <h3>Me-O Cat Food - For adult cats</h3>
+                    <p class="price">$4.60</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-cat-card">
+                <img src="images/cat9.png" alt="cat9"/>
+                    <h3>Minino Yum! Pure Tuna & Chicken - For adult cats</h3>
+                    <p class="price">$6.60</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+        </section>
+
+        <section id="bird" class="product-bird-section">
+            <div class="product-bird-card">
+                <img src="images/bird1.png" alt="bird1"/>
+                    <h3>Kaytee Forti-Diet Pro Health - For small birds</h3>
+                    <p class="price">$15.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-bird-card">
+                <img src="images/bird2.png" alt="bird2"/>
+                    <h3>ZuPreem FruitBlend Flavor - For small birds</h3>
+                    <p class="price">$20.14</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-bird-card">
+                <img src="images/bird3.png" alt="bird3"/>
+                    <h3>Versele-Laga Prestige Premium (Parakeet)</h3>
+                    <p class="price">$14.78</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-bird-card">
+                <img src="images/bird4.png" alt="bird4"/>
+                    <h3>Harrison’s Adult Lifetime Fine - For small birds</h3>
+                    <p class="price">$5.23</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-bird-card">
+                <img src="images/bird5.png" alt="bird5"/>
+                    <h3>Lafeber’s Classic Nutri-Berries - For pet birds</h3>
+                    <p class="price">12.07</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+        </section>
+
+        <section id="fish" class="product-fish-section">
+            <div class="product-fish-card">
+                <img src="images/fish1.png" alt="fish1"/>
+                <h3>TetraMin Tropical Flakes - For tropical fishs</h3>
+                <p class="price">$6.15</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-fish-card">
+                <img src="images/fish2.png" alt="fish2"/>
+                    <h3>Hikari Cichlid Gold - For big fishs</h3>
+                    <p class="price">$10.50</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+            
+            <div class="product-fish-card">
+                <img src="images/fish3.png" alt="fish3"/>
+                    <h3>Aqueon Tropical Flakes - For tropical and small fish</h3>
+                    <p class="price">$7.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-fish-card">
+                <img src="images/fish4.png" alt="fish4"/>
+                    <h3>Inve Thai Fish Food - For ornamental fish</h3>
+                    <p class="price">$13.50</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-fish-card">
+                <img src="images/fish5.png" alt="fish5"/>
+                    <h3>Aquafin Leaf Food - For ornamental fish</h3>
+                    <p class="price">$9.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-fish-card">
+                <img src="images/fish6.png" alt="fish6"/>
+                    <h3>Tetra Japan Fish Health Support Medicine</h3>
+                    <p class="price">$12.00</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-fish-card">
+                <img src="images/fish7.png" alt="fish7"/>
+                    <h3>JBL NovoLotl Fish Food for Nine Horned Fish</h3>
+                    <p class="price">$5.50</p>
+                    <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+        </section>
+        
+        <section id="bed" class="product-bed-section">
+            <div class="product-bed-card">
+                <img src="images/bed1.png" alt="bed1"/>
+                <h3>Semi-enclosed Crib Mattress (M)</h3>
+                <p class="price">$15.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-bed-card">
+                <img src="images/bed2.png" alt="bed2"/>
+                <h3>Wooden Bed (S)</h3>
+                <p class="price">$20.10</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-bed-card">
+                <img src="images/bed3.png" alt="bed3"/>
+                <h3>Wooden Box Bed (S)</h3>
+                <p class="price">$25.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-bed-card">
+                <img src="images/bed4.png" alt="bed4"/>
+                <h3>Grey House Mattress (M)</h3>
+                <p class="price">$17.50</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-bed-card">
+                <img src="images/bed5.png" alt="bed5"/>
+                <h3>Dream Bed (XL)</h3>
+                <p class="price">$35.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-bed-card">
+                <img src="images/bed6.png" alt="bed6"/>
+                <h3>Teddy Bear Pet Kennel (S)</h3>
+                <p class="price">$12.90</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-bed-card">
+                <img src="images/bed7.png" alt="bed7"/>
+                <h3>Large Pet Bed (XL)</h3>
+                <p class="price">$47.50</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-bed-card">
+                <img src="images/bed8.png" alt="bed8"/>
+                <h3>Large Pet Bed (XL)</h3>
+                <p class="price">$47.80</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+        </section>
+
+        <section id="dog-toys" class="product-dog-toys-section">
+            <div class="product-dog-toys-card">
+                <img src="images/dog-toys1.png" alt="dog-toys1"/>
+                <h3>Dumbbell Ball Toy</h3>
+                <p class="price">$5.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-toys-card">
+                <img src="images/dog-toys2.png" alt="dog-toys2"/>
+                <h3>Combo of 3 items (inflatable ball, wooden duck, twisted rope)</h3>
+                <p class="price">$18.50</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-toys-card">
+                <img src="images/dog-toys3.png" alt="dog-toys3"/>
+                <h3>Dog Teddy Bear</h3>
+                <p class="price">$4.20</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-toys-card">
+                <img src="images/dog-toys4.png" alt="dog-toys4"/>
+                <h3>Bear Face Rubber Ball</h3>
+                <p class="price">$6.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-dog-toys-card">
+                <img src="images/dog-toys5.png" alt="dog-toys5"/>
+                <h3>Rubber Bite Ball (M)</h3>
+                <p class="price">$7.50</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+        </section>
+
+        <section id="cat-toys" class="product-cat-toys-section">
+            <div class="product-cat-toys-card">
+                <img src="images/cat-toys1.png" alt="cat-toys1"/>
+                <h3>Cat Scratching Toy</h3>
+                <p class="price">$3.50</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-cat-toys-card">
+                <img src="images/cat-toys2.png" alt="cat-toys2"/>
+                <h3>4-Storey Ball Tower</h3>
+                <p class="price">$13.20</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-cat-toys-card">
+                <img src="images/cat-toys3.png" alt="cat-toys3"/>
+                <h3>2in1 Tube (scratch and ball)</h3>
+                <p class="price">$4.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-cat-toys-card">
+                <img src="images/cat-toys4.png" alt="cat-toys4"/>
+                <h3>Feather Fishing Rod</h3>
+                <p class="price">$6.50</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-cat-toys-card">
+                <img src="images/cat-toys5.png" alt="cat-toys5"/>
+                <h3>Fish Stuffed Animal</h3>
+                <p class="price">$7.03</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+        </section>
+
+        <section id="tray" class="product-tray-section">
+            <div class="product-tray-card">
+                <img src="images/tray1.png" alt="tray1"/>
+                <h3>Dog Food Bowls and Water Trays</h3>
+                <p class="price">$10.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-tray-card">
+                <img src="images/tray2.png" alt="tray2"/>
+                <h3>Cat Food Bowls and Water Trays</h3>
+                <p class="price">$12.50</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <div class="product-tray-card">
+                <img src="images/tray3.png" alt="tray3"/>
+                <h3>Bird Food Bowls and Water Trays</h3>
+                <p class="price">$8.00</p>
+                <button class="add-to-cart-btn">Add to Cart</button>
+            </div>
+
+            <script src="store.js" defer></script>
+    </main>
+
+    <footer>
+        <div class="footer-left">
+            <h2 class="shop-name">Kameo</h2>
+            <p class="slogan">© 2025 Kameo Pet Shop | All rights reserved</p>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p><strong>Hotline:</strong> 0968 983 205</p>
+            <p><strong>Email:</strong> nthhavy.05@gmail.com</p>
+        </div>
+    <div class="footer-links">
+        <div class="link-group">
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="link-group">
+            <a href="services.html">Services</a>
+            <a href="store.html">Store</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const userGreeting = document.getElementById("userGreeting");
+    const loginLink = document.getElementById("loginLink");
+    const logoutBtn = document.getElementById("logoutBtn");
+
+    const loggedInUser = JSON.parse(localStorage.getItem("loggedInUser"));
+
+    if (loggedInUser) {
+      userGreeting.textContent = `Hello, ${loggedInUser.name}`;
+      userGreeting.classList.remove("hidden");
+      loginLink.classList.add("hidden");
+      logoutBtn.classList.remove("hidden");
+
+      logoutBtn.addEventListener("click", function () {
+        localStorage.removeItem("loggedInUser");
+        location.reload();
+      });
+    }
+  });
+</script>
+</body>
+</html>

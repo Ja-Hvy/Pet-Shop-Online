@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Shop</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;700&display=swap">
+</head>
+<body>
+    <header>
+        <nav class="nav">
+            <div>
+                <a class="logo" href="index.html" class="logo">Kameo</a>
+            </div>
+            <ul>
+                <li><a href="about.html">About to Kameo</a></li>
+                <li><a href="store.html">Store</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+            <div class="header-user">
+                <span id="userGreeting" class="hidden"></span>
+                <a href="login.html" id="loginLink" class="login-button">Login</a>
+                <a href="#" id="logoutBtn" class="login-button hidden">Logout</a>
+                <a href="cart.html" class="cart-icon">
+                    <img src="images/cart-icon.png" alt="Cart">
+                </a>
+            </div>
+        </nav>
+    </header>
+    
+    <main class="container">
+        <div class="image-section">
+            <img src="images/contact.png" alt="minimartket">
+        </div>
+
+        <div class="text-section">
+            <h2>Kameo Pet Shop</h2>
+            <p>Welcome to Kameo Pet Shop, home to everything your pet needs. Thank you for your trust and choice!</p>
+            <div class="contact-info">
+                <p>Phone: 0934 894 634</p>
+                <p>Gmail: nthhavy.05@gmail.com</p>
+                <p>Instagram: <a href="https://www.instagram.com/hhavy.05/" target="_blank" class="link">@hhavy.05</a></p>
+            </div>
+        </div>
+
+        <div class="image-section">
+            <img src="images/contact1.png" alt="minimartket">
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-left">
+            <h2 class="shop-name">Kameo</h2>
+            <p class="slogan">© 2025 Kameo Pet Shop | All rights reserved</p>
+        </div>
+        <div class="footer-contact">
+            <h3>Contact Us</h3>
+            <p><strong>Hotline:</strong> 0968 983 205</p>
+            <p><strong>Email:</strong> nthhavy.05@gmail.com</p>
+        </div>
+        <div class="footer-links">
+            <div class="link-group">
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact Us</a>
+        </div>
+        <div class="link-group">
+            <a href="services.html">Services</a>
+            <a href="store.html">Store</a>
+        </div>
+    </div>
+</footer>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const userGreeting = document.getElementById("userGreeting");
+    const loginLink = document.getElementById("loginLink");
+    const logoutBtn = document.getElementById("logoutBtn");
+
+    const loggedInUser = JSON.parse(localStorage.getItem("loggedInUser"));
+
+    if (loggedInUser) {
+      userGreeting.textContent = `Hello, ${loggedInUser.name}`;
+      userGreeting.classList.remove("hidden");
+      loginLink.classList.add("hidden");
+      logoutBtn.classList.remove("hidden");
+
+      logoutBtn.addEventListener("click", function () {
+        localStorage.removeItem("loggedInUser");
+        location.reload();
+      });
+    }
+  });
+</script>
+</body>
+</html>

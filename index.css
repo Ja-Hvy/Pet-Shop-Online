@@ -1,0 +1,266 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+ /* header */
+.nav{
+    background-color: #4E342E;
+    color: white;
+    padding: 10px 20px;
+    justify-content: space-between;
+    display : flex;
+    line-height: 50px;
+}
+
+.nav .logo {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 13px;
+}
+
+.nav li {
+    display: inline;
+}
+
+.nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+.nav img {
+    width: 25px;
+    height: 25px;
+    vertical-align: middle;
+}
+
+/* banner */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    overflow: hidden;
+}
+
+.banner-image {
+    width: 100%;
+    height: 400px;
+    background-image: url('banner.jpg');
+    background-size: cover;
+    background-position: center;
+    z-index: 1;
+}
+
+.banner-text {
+    position: absolute;
+    top: 0;
+    left: 70%;
+    text-align: right;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    width: 400px;
+    height: 100%;
+    backdrop-filter: blur(1px);
+    z-index: 2;
+    padding-top: 100px;
+}
+
+.banner-text h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.banner-text p {
+    line-height: 20px;
+}
+
+/* shop now */
+.banner-text button.store {
+    background-color: #6D4C41;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 25px;
+    position : relative;
+    top: 30px;
+}
+
+.banner-text button.store:hover {
+    background-color: #FFF;
+    color: #333;
+}
+
+/* main */
+main {
+    padding: 20px;
+    background-color: #fff;
+}
+
+.pet-wash {
+  display: flex;
+  align-items: center;
+  padding: 40px;
+  gap: 40px;
+  background: #fff;
+}
+
+.pet-wash-left {
+  flex: 1;
+}
+
+.pet-wash-left h2 {
+  font-size: 32px;
+  color: #6D4C41;
+
+}
+
+.pet-wash-left p {
+  margin: 15px 0;
+  font-size: 16px;
+  max-width: 350px;
+  line-height: 1.5;
+  text-align: justify;
+
+}
+
+.pet-wash-left a {
+  color: #2B6EA6;
+  text-decoration: underline;
+}
+
+.pet-wash-right {
+  flex: 2;
+}
+
+.carousel {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding-bottom: 10px;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  flex: 0 0 auto;
+  scroll-snap-align: center;
+}
+
+.card img {
+  width: 200px;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+
+/* footer */
+footer.footer {
+    background-color: #4E342E; 
+    color: white;
+    padding: 40px 60px;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* logo and slogan */
+.footer-left {
+    flex: 1;
+}
+
+.footer-left .shop-name {
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0 0 10px 0;
+}
+
+.footer-left .slogan {
+    font-size: 14px;
+    margin: 0;
+}
+
+/* contact s */
+.footer-contact {
+    flex: 1;
+    text-align: left;
+}
+
+.footer-contact h3 {
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.footer-contact p {
+    font-size: 15px;
+    margin: 5px 0;
+}
+
+/* links 2 groups */
+.footer-links {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    margin-bottom: 20px;
+}
+
+.link-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.link-group a {
+    color: #FFD700;  
+    text-decoration: none;
+    font-size: 16px;
+    transition: color 0.3s ease;
+}
+
+.link-group a:hover {
+    color: #fff;
+}
+
+
+@media (max-width: 768px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-left, .footer-middle, .footer-right {
+        align-items: center;
+    }
+}
+
+/* name */
+.hidden {
+  display: none;
+}
+
+#userGreeting {
+  font-weight: normal;
+  color: #FFD700;
+  font-size: 15px;
+  margin-right: 10px;
+}

@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+}
+
+/* background */
+.overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.297);
+  justify-content: center;
+  align-items: center;
+}
+
+/* sign up box */
+.sign-up-box {
+  background-color: #fff;
+  padding: 30px 30px;        
+  border-radius: 12px;
+  text-align: center;
+  width: 450px;              
+  height: 570px;           
+  position: relative;
+}
+
+/* sign up */
+.sign-up-box h2 {
+  color: #4E342E;
+  font-size: 43px;
+  font-family: 'Baloo 2', cursive;
+  margin-bottom: 5px;        
+  transition: color 0.3s ease;
+  letter-spacing: 1.5px;
+}
+
+.sign-up-box h2:hover {
+  color: #C2A27A;
+}
+
+.underline {
+  width: 60px;
+  height: 2px;
+  background-color: #4E342E;
+  border: none;
+  margin: 0 auto 20px auto;
+}
+
+
+/* x */
+.close-btn {
+  position: absolute;
+  top: 20px;                  
+  right: 20px;                
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: normal;
+}
+
+/* name, email, password and confirm password */
+.sign-up-box input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 100px;
+  font-size: 13px;
+  background-color: #fff;
+}
+
+.sign-up-box {
+  margin-top: 25px; 
+}
+
+.sign-up-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+.sign-up-group label {
+  width: 87%;
+  text-align: left;
+  font-size: 14.3px;
+  color: #333;
+  margin-bottom: 1px;
+}
+
+.sign-up-box input {
+  width: 90%;
+  padding: 10px;
+  margin-bottom: 20px;  
+  border: 1px solid #ccc;
+  border-radius: 100px;
+  font-size: 13px;
+  background-color: #fff;
+  margin-bottom: 17px;
+}
+
+/* done */
+.sign-up-box button {
+  background: #4E342E;
+  color: white;
+  padding: 10px 35px;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 15px;
+  margin-top: 10px; 
+}
+
+.sign-up-box button:hover {
+  background-color: #C2A27A;
+  color: #fff;
+}
+
+/* alert */
+.custom-alert {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #FFF8DC;
+  border: none;
+  border-radius: 12px;
+  padding: 20px 20px;
+  z-index: 1000;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  font-family: 'Segoe UI', sans-serif;
+  max-width: 300px;
+  text-align: center;
+  color: #333;
+}
+
+.custom-alert button {
+  padding: 8px 15px;
+  border: none;
+  background-color: #4E342E;
+  color: #fff;
+  border-radius: 50px;
+  cursor: pointer;
+  margin-top: 5px;
+  font-size: 13px;
+  font-family: 'Baloo 2', cursive;
+}
+
+.custom-alert.hidden {
+  display: none;
+}
+

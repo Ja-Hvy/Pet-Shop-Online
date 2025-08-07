@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pay Now</title>
+  <link rel="stylesheet" href="pay.css">
+</head>
+<body>
+  <div id="payPopup" class="popup-overlay">
+    <div class="popup-content">
+      <button class="close-btn" onclick="closePayPopup()">×</button>
+      <h2>Review Your Cart</h2>
+
+      <div id="pay-items" class="pay-items"></div>
+
+      <div class="price-summary">
+        <hr />
+        <p class="total-line"><strong>Total: </strong> <span id="pay-total"><strong>$0.00</strong></span></p>
+      </div>
+
+      <button class="pay-btn">Pay Now</button>
+    </div>
+  </div>
+
+  <script src="pay.js"></script>
+
+  <div id="successPopup" class="success-popup hidden">
+  <p>Payment successful!</p>
+</div>
+</body>
+</html>
